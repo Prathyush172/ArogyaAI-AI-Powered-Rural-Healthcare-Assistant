@@ -1,0 +1,38 @@
+{
+  "nav": {
+    "dashboard": "Dashboard",
+    "symptoms": "Symptom Checker",
+    "voice": "Voice Assistant",
+    "records": "Health Records",
+    "reminders": "Medicine Reminders",
+    "prescriptions": "Prescriptions",
+    "chatbot": "Health Chatbot",
+    "admin": "Admin Panel"
+  },
+  "symptom": {
+    "title": "AI Symptom Checker",
+    "placeholder": "Describe your symptoms...",
+    "analyze": "Analyze Symptoms",
+    "risk": "Risk Level",
+    "conditions": "Possible Conditions",
+    "recommendations": "Recommendations",
+    "specialist": "Recommended Specialist"
+  },
+  "emergency": {
+    "title": "⚠️ EMERGENCY ALERT",
+    "message": "Critical symptoms detected! Seek immediate medical attention.",
+    "call": "Call Emergency: 108",
+    "dismiss": "I understand the risk"
+  },
+  "common": {
+    "loading": "Loading...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "add": "Add",
+    "submit": "Submit",
+    "search": "Search",
+    "logout": "Logout"
+  }
+}
